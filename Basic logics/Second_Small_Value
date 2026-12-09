@@ -1,0 +1,16 @@
+class secondsmallval{
+    public static void main(String[] args){
+        int[] n={4,25,3,45,4,8,7,8};
+        int small1=Integer.MAX_VALUE,small2=Integer.MAX_VALUE;
+        for(int i=0;i<n.length;i++){
+            if(n[i]<small1){
+                small2=small1;
+                small1=n[i];
+            }
+            else if(n[i]<small2 && n[i]>small1){
+                small2=n[i];
+            }
+        }
+        System.out.println(small2);
+    }
+}
